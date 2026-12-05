@@ -12,17 +12,17 @@ while choreNum <= total_chores:
     elif choreNum == 3: next_chore = "Take out the trash"
     else: next_chore = "Wash the dishes."
 
-answer = input(f"Have you finished{next_chore}?(yes|no): ")
+    answer = input(f"Have you finished{next_chore}?(yes|no): ")
 
-if answer == "yes":
-    completedCount += 1
-    choreNum += 1
-    print("Great job chore completed")
-else:
-    print("Ok!! Finish it and check again.")
+    if answer == "yes":
+        completedCount += 1
+        choreNum += 1
+        print("Great job chore completed")
+    else:
+        print("Ok!! Finish it and check again.")
 
-print("Chores remaining",total_chores - completedCount)
-print()
+    print("Chores remaining",total_chores - completedCount)
+    print()
 
 print('All chores complete.')
 print("Grest work finishing your entire checklist today!!")
