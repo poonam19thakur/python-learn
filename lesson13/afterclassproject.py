@@ -1,7 +1,7 @@
 # Loop Art Designer
  
 # PART 1: Star pyramid pattern
-print("===== STAR PYRAMID PATTERN =====")
+print("===⭐============ STAR PYRAMID PATTERN ============⭐===")
  
 rows = int(input("Enter number of rows for star pattern: "))
  
@@ -12,9 +12,9 @@ for i in range(rows):
  
  
 # PART 2: Floyd's Triangle pattern
-print("===== FLOYD'S TRIANGLE =====")
+print("===🔺===== FLOYD'S TRIANGLE =====🔺===")
  
-rows = int(input("Enter number of rows for Floyd's Triangle: "))
+rows = int(input("Enter number of rows: "))
 number = 1
  
 for i in range(1, rows + 1):
@@ -25,7 +25,7 @@ for i in range(1, rows + 1):
  
  
 # PART 3: Diamond number pattern
-print("===== DIAMOND NUMBER PATTERN =====")
+print("===💎💎===== DIAMOND NUMBER PATTERN =====💎💎===")
  
 row_size = int(input("Enter number of rows for diamond pattern: "))
  
@@ -64,3 +64,4 @@ for i in range(1, half_rows):
         print(number, end="")
         number += 1
     print()
+ print("===💎🔺⭐======== CODING IS THE FUTURE ========💎🔺⭐===")
