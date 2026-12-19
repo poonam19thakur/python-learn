@@ -41,3 +41,4 @@ while count < max_attempts and guess != secret:
 if guess != secret:
     print("Game over")
     print(f"The secret number was {secret}.")
+    
