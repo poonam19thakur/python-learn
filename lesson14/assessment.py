@@ -10,7 +10,7 @@ print("After each wrong guess I will give you a hint.")
 print()
 
 while count < max_attempts and guess != secret:
-    guess = int(input("Your guess: "))
+    guess = int(input("Your guess ➡In numbers only⬅: "))
     count += 1
     if guess == secret:
         print("You guessed it! You win!")
