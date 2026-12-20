@@ -16,15 +16,15 @@ while count < max_attempts and guess != secret:
         print("You guessed it! You win!")
     else:
         if guess > secret:
-            diff = guess - secret
+            difference = guess - secret
         else:
-            diff = secret - guess
+            difference = secret - guess
 
-        if diff >= 20:
+        if difference >= 20:
             print("Ice cold")
-        elif diff >= 10:
+        elif difference >= 10:
             print("Cold")
-        elif diff >= 5:
+        elif difference >= 5:
             print("Warm")
         else:
             print("Hot")
