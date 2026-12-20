@@ -22,7 +22,7 @@ def calculate_change(ammount_paid , totalCost):
     return round(ammount_paid - totalCost,2)
 
 change_due = calculate_change(ammount_paid , rounded_total)
-print(f"CHANGE DUE:{change_due} ")
+print(f"CHANGE DUE: {change_due} ")
 def thank_you_message():
     if number_of_items >= 5:
         print("BIG HONOUR!!\n","THANK YOU SIR!!")
