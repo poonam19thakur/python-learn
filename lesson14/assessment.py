@@ -11,10 +11,6 @@ print()
 
 while count < max_attempts and guess != secret:
     guess = int(input("Your guess: "))
-    if guess == int:
-        continue
-    else:
-        print("💀💀ERROR 456💀💀")
     count += 1
     if guess == secret:
         print("You guessed it! You win!")
