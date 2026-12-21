@@ -64,4 +64,4 @@ for i in range(1, half_rows):
         print(number, end="")
         number += 1
     print()
- print("===💎🔺⭐======== CODING IS THE FUTURE ========💎🔺⭐===")
+print("===💎🔺⭐======== CODING IS THE FUTURE ========💎🔺⭐===")

@@ -30,7 +30,7 @@ def thank_you_message():
         print('THANK YOU FOR SHOPPING!!')
 print("==================== BILL ====================")
 print(f"PRICE PER ITEM {price_per_art_item}") 
-print(f"CUPS SOLD {number_of_items}") 
+print(f"ITEMS SOLD {number_of_items}") 
 print(f"TOTAL COST {total_cost}")
 print(f"ROUNDED TOTAL {rounded_total}")
 thank_you_message()
