@@ -19,15 +19,10 @@ def seating_arrangements(guests):
         return 1
     else:
         return guests * seating_arrangements(guests - 1)
- 
- 
+
 print(seating_arrangements.__doc__)
  
 print("Seating arrangements for 1 guest:", seating_arrangements(1))
 print("Seating arrangements for 2 guests:", seating_arrangements(2))
 print("Seating arrangements for 3 guests:", seating_arrangements(3))
 print("Seating arrangements for 10 guests:", seating_arrangements(10))
-
-    
-    
-    
